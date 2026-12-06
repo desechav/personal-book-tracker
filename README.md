@@ -28,7 +28,9 @@ How to Run
 4. Build and run the program.
 5. Use the menu to manage your book collection.
 
-Screenshots
+Screenshot
+
+
 <img width="867" height="464" alt="Screenshot 2026-12-04 213947" src="https://github.com/user-attachments/assets/21be266d-f706-4318-949b-c316ec1bb88c" />
 
 Purpose
